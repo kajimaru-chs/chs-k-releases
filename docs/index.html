@@ -26,10 +26,10 @@
         <p class="edition"><span></span>K EDITION<span></span></p>
         <p class="intro">Forge your hero with powerful skills and crafted items, battle relentless enemy waves, and outlast your rivals.</p>
         <div class="hero-action" id="downloads">
-          <p class="release-label"><span class="status-dot"></span> Current official release · K2.8</p>
-          <a class="button primary" href="https://github.com/kajimaru-chs/chs-k-releases/releases/download/K2.8/Custom.Hero.Survival.K2.8.Z2.6.w3x">Download K2.8 <span aria-hidden="true">↓</span></a>
-          <p class="file-note">Warcraft III map <span>·</span> .w3x <span>·</span> 6.41 MiB <span>·</span> Direct download</p>
-          <a class="text-link" href="#release-K2.8">See what changed <span aria-hidden="true">↗</span></a>
+          <p class="release-label"><span class="status-dot"></span> Current official release · K2.9</p>
+          <a class="button primary" href="https://github.com/kajimaru-chs/chs-k-releases/releases/download/K2.9/Custom.Hero.Survival.K2.9.Z2.6.w3x">Download K2.9 <span aria-hidden="true">↓</span></a>
+          <p class="file-note">Warcraft III map <span>·</span> .w3x <span>·</span> 6.42 MiB <span>·</span> Direct download</p>
+          <a class="text-link" href="#release-K2.9">See what changed <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <div class="hero-art"><img src="assets/k-edition.png" width="1254" height="1254" alt="K Edition artwork: a glowing golden crown above a crossed sword and violet staff in a torchlit arena." fetchpriority="high"><span class="art-caption">FORGE. SURVIVE. PREVAIL.</span></div>
@@ -37,8 +37,16 @@
     <div class="rune-divider wrap" aria-hidden="true"><span>✦</span></div>
     <section class="archive wrap" id="changelogs" aria-labelledby="archive-title">
       <div class="section-heading"><div><p class="eyebrow">THE ARMORY</p><h2 id="archive-title">Downloads &amp; changelogs</h2></div><p>Choose your build.<br>Know what changed.</p></div>
-      <div class="release-list"><article class="release-card current" id="release-K2.8">
-  <div class="release-top"><div><div class="release-title"><h3>K2.8</h3><span class="badge">Current official</span></div><p class="release-description">Control cleansing, vitality theft and Blazing Soul upgrades.</p></div>
+      <div class="release-list"><article class="release-card current" id="release-K2.9">
+  <div class="release-top"><div><div class="release-title"><h3>K2.9</h3><span class="badge">Current official</span></div><p class="release-description">Floating combat numbers, Rhazek changes and a Mana Shield fix.</p></div>
+  <div class="release-download"><a class="button secondary" href="https://github.com/kajimaru-chs/chs-k-releases/releases/download/K2.9/Custom.Hero.Survival.K2.9.Z2.6.w3x">Download K2.9 <span aria-hidden="true">↓</span></a><p class="file-note">.w3x · 6.42 MiB</p></div></div>
+  <details><summary>Read changelog <span class="sr-only">for K2.9</span></summary><div class="changelog"><h4>Combat numbers</h4>
+<ul><li>Use <code>-showdamage</code> or <code>-sd</code> to toggle floating combat numbers. The setting starts off and applies only to you.</li><li>See damage you deal and receive, including incoming wave attacks. Numbers reflect HP lost after defenses. Fully blocked hits and damage absorbed by Mana Shield stay hidden.</li><li>Colors distinguish damage sources and healing. Larger hits use larger numbers. Grievous Wounds appears in pink a quarter of a second after the main hit. Shadow Strike keeps its own magic damage number without a duplicate.</li></ul>
+<h4>Heroes</h4>
+<ul><li><strong class="hero-name" style="color:#ff8d9d">Rhazek</strong><ul><li>Bloodletting reduces healing by 40% at level 1 and reaches 100% at level 100. Each hit refreshes the three-second effect.</li><li>Crimson Requiem leaves enemy maximum HP intact. Rhazek still gains temporary maximum HP equal to the damage dealt and heals for twice that amount. Combat numbers from the field stop when it disappears. The maximum HP bonus lasts five more seconds.</li></ul></li><li><strong class="hero-name" style="color:#7edeea">Naga Siren</strong> regains the Mana Shield visual after Tidal Blink if the shield is still active.</li></ul></div></details>
+</article>
+<article class="release-card previous" id="release-K2.8">
+  <div class="release-top"><div><div class="release-title"><h3>K2.8</h3><span class="badge">Previous release</span></div><p class="release-description">Control cleansing, vitality theft and Blazing Soul upgrades.</p></div>
   <div class="release-download"><a class="button secondary" href="https://github.com/kajimaru-chs/chs-k-releases/releases/download/K2.8/Custom.Hero.Survival.K2.8.Z2.6.w3x">Download K2.8 <span aria-hidden="true">↓</span></a><p class="file-note">.w3x · 6.41 MiB</p></div></div>
   <details><summary>Read changelog <span class="sr-only">for K2.8</span></summary><div class="changelog"><h4>Heroes</h4>
 <ul><li><strong>May:</strong> Guardian Angel can be activated under supported crowd control and cleanses existing negative effects on May when activated.</li><li><strong>Rhazek:</strong> Crimson Requiem retains its damage. Each damaging tick grants temporary maximum HP equal to damage dealt, heals for twice that amount, and temporarily reduces the surviving target&#x27;s maximum HP. These vitality changes last through the field and five seconds afterward.</li><li><strong>Zaron:</strong> Returning Blades empowers five attacks instead of three. Existing ricochet limits, targeting and damage remain unchanged.</li></ul>
