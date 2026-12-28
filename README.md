@@ -10,7 +10,7 @@ Created by **Kajimaru, YakumoRan, ZiHeLL, and Aduxxor**.
 **[Download the map](https://kajimaru-chs.github.io/chs-k-releases/)**
 
 The K Edition website provides direct map downloads and full changelogs for
-**official releases only**. K2.9 is the current official release.
+**official releases only**. K2.9.2 is the current official release.
 Testing candidates are not listed on the website.
 
 ## Install the map
@@ -23,9 +23,10 @@ in `Download/Game Builds`. Prereleases are candidates, not an announcement of
 completed online validation. Use an official release for public hosting.
 
 Target graphics modes are Classic, Reforged/HD, and Definitive Edition in the
-current Warcraft III client. Immediate online disconnections have been reported
-and remain under investigation. K1.0.2 addresses Summon Tech purchases; it does
-not claim to resolve those disconnections.
+current Warcraft III client. Loading disconnects remain under investigation.
+K2.9.2 saves two rotating startup logs in Warcraft III/CustomMapData.
+If a disconnect occurs, preserve CHS_K_startup_0.txt and CHS_K_startup_1.txt
+before starting another match.
 
 ## Report a problem
 
